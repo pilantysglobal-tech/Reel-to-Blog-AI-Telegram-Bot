@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: reel-to-blog-bot
+    runtime: docker
+    plan: free
+    region: oregon
+    branch: main
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: NVIDIA_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: INSTAGRAM_SESSION_ID
+        sync: false
+      - key: OUTPUT_TARGET
+        value: chat_only

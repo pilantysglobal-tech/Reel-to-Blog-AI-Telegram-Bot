@@ -1,0 +1,33 @@
+# Environment & Secrets (NEVER COMMIT)
+.env
+*.env
+cookies.txt
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Application Data & Media
+data/*.db
+data/*.sqlite
+temp_media/*
+!temp_media/.gitkeep
+
+# IDE / Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+data/*.db
+temp_media/*
+.git/
+.gitignore
+README.md
+start_bot.bat
